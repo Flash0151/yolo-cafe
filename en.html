@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a120b" />
+
+  <!-- Language preference: redirect if stored choice differs from this page -->
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem('adore-lang');
+        var here = document.documentElement.lang;
+        if (pref && pref !== here) {
+          if (pref === 'en' && here === 'ar') window.location.replace('en.html');
+          else if (pref === 'ar' && here === 'en') window.location.replace('index.html');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- ============================================================
+       EDIT THESE META TAGS WHEN THE BUSINESS IS FINALIZED
+       ============================================================ -->
+  <title>Yolo Cafe | Coffee Shop – Ismailia, Egypt</title>
+  <meta name="description" content="Yolo Cafe is a coffee shop in Ismailia, Egypt — a calm spot for a good cup of coffee in the heart of the city. Call 0128 456 2334 or come visit us." />
+  <meta name="keywords" content="Yolo Cafe, coffee shop, cafe, Ismailia, Egypt" />
+  <meta name="author" content="Yolo Cafe" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="Yolo Cafe" />
+  <meta property="og:title" content="Yolo Cafe | Coffee Shop – Ismailia, Egypt" />
+  <meta property="og:description" content="Yolo Cafe is a coffee shop in Ismailia, Egypt — a calm spot for a good cup of coffee in the heart of the city." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=80&auto=format&fit=crop" />
+  <meta property="og:locale" content="en_EG" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yolo Cafe | Coffee Shop – Ismailia, Egypt" />
+  <meta name="twitter:description" content="Yolo Cafe is a coffee shop in Ismailia, Egypt — a calm spot for a good cup of coffee in the heart of the city." />
+
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a120b'/%3E%3Ctext x='50' y='66' font-family='Georgia, serif' font-size='58' fill='%23c19a4b' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: preconnect + load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ============================================================
+       LOCAL-BUSINESS STRUCTURED DATA (JSON-LD)
+       Edit values here to match the finalised business info.
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Yolo Cafe",
+    "alternateName": "Yolo Cafe - Ismailia",
+    "description": "Yolo Cafe is a coffee shop in Ismailia, Egypt — a calm spot for a good cup of coffee in the heart of the city.",
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=80&auto=format&fit=crop",
+    "url": "",
+    "telephone": "+201284562334",
+    "servesCuisine": ["Cafe"],
+    "acceptsReservations": "False",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "J76V+C8C, New Ard El-Gamaiat Street, next to PlayStation HULK, beside El-Nouby (the ration guy)",
+      "addressLocality": "Ismailia",
+      "addressRegion": "Ismailia Governorate",
+      "addressCountry": "EG"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "1",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "02:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "00:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "01:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "14:00", "closes": "02:00" }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- =========================================================
+       HEADER / NAV
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Yolo Cafe — home">
+        <span class="brand-mark" aria-hidden="true">Y</span>
+        <span class="brand-name">Yolo Cafe</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#why-visit">Why Visit</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#location">Find Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-ghost btn-sm">Contact</a>
+        <a href="index.html" class="btn btn-ghost btn-sm lang-switch" data-lang="ar" hreflang="ar" aria-label="Switch to Arabic">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>
+          <span>العربية</span>
+        </a>
+        <a href="tel:+201284562334" class="btn btn-primary btn-sm nav-call" aria-label="Call Yolo Cafe">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+          <span>0128 456 2334</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+
+        <div class="mobile-menu-status">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <strong>Yolo Cafe</strong>
+            <span>Cafe · Ismailia, Egypt</span>
+          </div>
+        </div>
+
+        <nav aria-label="Mobile navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#why-visit">Why Visit</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#location">Find Us</a></li>
+            <li><a href="#hours">Hours</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="mobile-menu-actions">
+          <a href="index.html" class="mobile-action mobile-action-lang" data-lang="ar">
+            <span class="mobile-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>
+            </span>
+            <div>
+              <span class="mobile-action-label">اللغة</span>
+              <span class="mobile-action-value">العربية</span>
+            </div>
+          </a>
+          <a href="tel:+201284562334" class="mobile-action mobile-action-call">
+            <span class="mobile-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <span class="mobile-action-label">Call us</span>
+              <span class="mobile-action-value">0128 456 2334</span>
+            </div>
+          </a>
+          <a href="https://wa.me/201284562334" class="mobile-action mobile-action-wa" target="_blank" rel="noopener">
+            <span class="mobile-action-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.6L2 22l4.5-1.5A11 11 0 1 0 20.5 3.5zm-8.4 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.7.9.9-2.6-.2-.3A9 9 0 1 1 12.1 20.5zm5.1-6.6c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1s-.7.9-.8 1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.8.4a3.2 3.2 0 0 0-1 2.3c0 1.4 1 2.7 1.1 2.9a10.2 10.2 0 0 0 4 3.5c1.6.6 2.2.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.3-.2-.6-.4z"/></svg>
+            </span>
+            <div>
+              <span class="mobile-action-label">WhatsApp</span>
+              <span class="mobile-action-value">Message us</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="mobile-menu-address">
+          J76V+C8C, New Ard El-Gamaiat Street, Ismailia, Egypt
+        </p>
+
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1920&q=80&auto=format&fit=crop"
+          alt=""
+          loading="eager"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Cafe · Ismailia, Egypt</p>
+        <h1 id="hero-title" class="hero-title">Yolo Cafe</h1>
+        <p class="hero-tagline">
+          A calm spot in the heart of Ismailia, where good coffee and a warm,
+          relaxed atmosphere invite you to slow down and stay a while.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary btn-lg">Our Menu</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">Contact Us</a>
+        </div>
+        <div class="hero-meta" aria-label="Quick info">
+          <span class="hero-meta-item" aria-label="Google rating">
+            ★ 5.0 / 5 · 1 Google review
+          </span>
+          <span class="hero-meta-item">
+            Cafe · Ismailia, Egypt
+          </span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to next section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT
+         ========================================================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80&auto=format&fit=crop"
+            alt="Interior of a warmly lit cafe with wooden tables and coffee drinks"
+            loading="lazy"
+          />
+          <div class="about-media-badge" aria-hidden="true">
+            <span class="badge-num">5.0</span>
+            <span class="badge-label">Google<br/>Rating</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow">About Yolo Cafe</p>
+          <h2 id="about-title" class="section-title">A calm cafe in the heart of Ismailia.</h2>
+          <p class="lead">
+            Yolo Cafe is a coffee shop in Ismailia — a simple, quiet place to rest
+            with a good cup of coffee and a calm, welcoming atmosphere.
+          </p>
+          <p>
+            Whether you stop by quickly for your coffee or sit a while to unwind,
+            we offer a small, peaceful corner of the city in the middle of Ismailia.
+          </p>
+
+          <ul class="about-features" role="list">
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+              </span>
+              <div>
+                <h3>Coffee &amp; Drinks</h3>
+                <p>A carefully prepared cup of coffee in a relaxed cafe atmosphere.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3z"/></svg>
+              </span>
+              <div>
+                <h3>Calm atmosphere</h3>
+                <p>A simple, quiet space to sit without a rush and enjoy your time.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </span>
+              <div>
+                <h3>In the heart of Ismailia</h3>
+                <p>A cafe in Ismailia that's easy to reach for a quick break.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         GALLERY
+         ========================================================= -->
+    <section class="section section-alt gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Food &amp; Drinks</p>
+          <h2 id="gallery-title" class="section-title">A glimpse of the table.</h2>
+          <p class="section-sub">
+            A glimpse of the Yolo Cafe atmosphere — photos from a warm cafe and good coffee.
+          </p>
+        </div>
+
+        <div class="gallery-grid" role="list">
+          <figure class="gallery-item gallery-item-tall" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop"
+              alt="Latte art in a ceramic cup, top view"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=900&q=80&auto=format&fit=crop"
+              alt="Warm, modern cafe interior with wooden tables"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=80&auto=format&fit=crop"
+              alt="Coffee being poured into a glass cup"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item gallery-item-wide" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=1200&q=80&auto=format&fit=crop"
+              alt="Espresso cup on a wooden table beside pastries"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=900&q=80&auto=format&fit=crop"
+              alt="A latte in a ceramic cup"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+          <figure class="gallery-item" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=80&auto=format&fit=crop"
+              alt="A coffee mug on a wooden table"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('gallery-item-broken');this.style.display='none';"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MENU
+         ========================================================= -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Menu</p>
+          <h2 id="menu-title" class="section-title">Our Menu.</h2>
+          <p class="section-sub">
+            A selection of drinks and light bites at Yolo Cafe.
+          </p>
+        </div>
+
+        <div class="menu-categories">
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>Coffee &amp; Hot Drinks</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Espresso</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 35</span>
+                </div>
+                <p class="menu-desc">A concentrated shot of fine coffee.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Cappuccino</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 55</span>
+                </div>
+                <p class="menu-desc">Steamed milk with soft foam over espresso.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Latte</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 60</span>
+                </div>
+                <p class="menu-desc">Espresso with warm milk and light foam.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Turkish Coffee</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 40</span>
+                </div>
+                <p class="menu-desc">Traditional Turkish coffee brewed on sand.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>Cold Drinks</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Iced Latte</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 65</span>
+                </div>
+                <p class="menu-desc">Latte served over ice.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Frappé</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 70</span>
+                </div>
+                <p class="menu-desc">Iced coffee drink with a creamy texture.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Fresh Orange Juice</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 45</span>
+                </div>
+                <p class="menu-desc">Freshly hand-squeezed orange juice.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Chocolate Milkshake</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 75</span>
+                </div>
+                <p class="menu-desc">Rich, creamy chocolate milkshake.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>Desserts</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Kunafa</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 55</span>
+                </div>
+                <p class="menu-desc">Cheese kunafa with rose syrup.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Baklava</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 50</span>
+                </div>
+                <p class="menu-desc">Layered pastry with nuts and syrup.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Cheesecake</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 65</span>
+                </div>
+                <p class="menu-desc">Soft cheesecake with berry sauce.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Chocolate Cake</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 60</span>
+                </div>
+                <p class="menu-desc">Moist chocolate cake.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-category">
+            <header class="menu-category-head">
+              <h3>Light Bites</h3>
+              <span class="menu-category-rule" aria-hidden="true"></span>
+            </header>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Cheese Sandwich</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 50</span>
+                </div>
+                <p class="menu-desc">Fresh bread with cheese and nuts.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Meat Pie</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 70</span>
+                </div>
+                <p class="menu-desc">Pastry filled with seasoned minced meat.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item-row">
+                  <h4>Mini Pizza</h4>
+                  <span class="menu-dots" aria-hidden="true"></span>
+                  <span class="menu-price">E£ 80</span>
+                </div>
+                <p class="menu-desc">Small pizza with tomato sauce and cheese.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WHY VISIT
+         ========================================================= -->
+    <section class="section section-alt why-visit" id="why-visit" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why Visit</p>
+          <h2 id="why-title" class="section-title">Reasons regulars keep coming back.</h2>
+          <p class="section-sub">
+            Yolo Cafe is a coffee shop in Ismailia — a simple, calm place to relax and enjoy a good coffee.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <h3>Calm, relaxed atmosphere</h3>
+            <p>A simple, quiet space to sit without a rush and enjoy your time and your coffee.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Easy-to-reach location</h3>
+            <p>In the heart of Ismailia — simple to reach for a quick break or a quiet sit-down.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Friendly service</h3>
+            <p>A team that looks after you from the moment you arrive until you leave.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </div>
+            <h3>Coffee to start your day</h3>
+            <p>We take care with every cup you order, morning or any time of the day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         REVIEWS
+         ========================================================= -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Customer Feedback</p>
+          <h2 id="reviews-title" class="section-title">What customers say.</h2>
+
+          <div class="rating-summary" role="group" aria-label="Google rating summary">
+            <div class="rating-stars" aria-hidden="true">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="rating-score"><strong>5.0</strong> / 5 · based on 1 Google review</p>
+          </div>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-card-stars" aria-label="5 out of 5">★★★★★</div>
+            <h3 class="review-card-title">A 5.0 rating on Google.</h3>
+            <p class="review-card-body">
+              Yolo Cafe is a new coffee shop in Ismailia and earned its first Google
+              review at 5.0 out of 5. We look forward to sharing your experience
+              after your visit!
+            </p>
+            <p class="review-card-source">— Google review</p>
+          </article>
+        </div>
+
+        <p class="reviews-disclaimer">
+          The rating is based on a limited number of publicly available Google
+          reviews. Share your experience after visiting to help future guests.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LOCATION
+         ========================================================= -->
+    <section class="section section-alt location" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Find Us</p>
+          <h2 id="location-title" class="section-title">Where to find Yolo Cafe.</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info">
+            <address>
+              <h3>Yolo Cafe</h3>
+              <p>
+                J76V+C8C, New Ard El-Gamaiat Street,<br />
+                next to PlayStation HULK, beside El-Nouby (the ration guy),<br />
+                Ismailia 41611, Ismailia Governorate, Egypt
+              </p>
+            </address>
+
+            <ul class="location-list" role="list">
+              <li>
+                <span class="location-list-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <div>
+                  <strong>Our hours</strong>
+                  <p>We're open daily — see the hours section for details.</p>
+                </div>
+              </li>
+              <li>
+                <span class="location-list-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <strong>Find us</strong>
+                  <p>In the Ard El-Gamaiat area of Ismailia, near PlayStation HULK.</p>
+                </div>
+              </li>
+              <li>
+                <span class="location-list-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+201284562334" class="link">0128 456 2334</a></p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="location-actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.google.com/maps/dir/?api=1&destination=J76V%2BC8C%20Ismailia%20Egypt"
+                target="_blank" rel="noopener"
+              >Get Directions</a>
+              <a
+                class="btn btn-outline"
+                href="https://www.google.com/maps/search/?api=1&query=J76V%2BC8C%20Ismailia%20Egypt"
+                target="_blank" rel="noopener"
+              >View on Google Maps</a>
+            </div>
+          </div>
+
+          <div class="location-map">
+            <iframe
+              title="Map showing Yolo Cafe in Ismailia"
+              src="https://maps.google.com/maps?q=J76V%2BC8C+Ismailia+Egypt&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HOURS
+         ========================================================= -->
+    <section class="section hours" id="hours" aria-labelledby="hours-title">
+      <div class="container hours-inner">
+        <div class="section-head">
+          <p class="eyebrow">Opening Hours</p>
+          <h2 id="hours-title" class="section-title">Our hours.</h2>
+          <p class="section-sub">
+            Our weekly opening hours at Yolo Cafe.
+          </p>
+        </div>
+
+        <div class="hours-card">
+          <div class="hours-row hours-row-head">
+            <div>Day</div>
+            <div>Hours</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Saturday</strong></div>
+            <div>9:00 AM – 2:00 AM</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Sunday</strong></div>
+            <div>10:00 AM – 12:00 AM</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Monday</strong></div>
+            <div>9:00 AM – 12:00 AM</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Tuesday</strong></div>
+            <div>9:00 AM – 12:00 AM</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Wednesday</strong></div>
+            <div>9:00 AM – 12:00 AM</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Thursday</strong></div>
+            <div>9:00 AM – 1:00 AM</div>
+          </div>
+          <div class="hours-row">
+            <div><strong>Friday</strong></div>
+            <div>2:00 PM – 2:00 AM</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT
+         ========================================================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-text">
+            <p class="eyebrow eyebrow-light">Get in Touch</p>
+            <h2 id="contact-title" class="section-title section-title-light">A coffee, an order, or a question away.</h2>
+            <p class="lead lead-light">
+              The fastest way to reach Yolo Cafe is by phone or WhatsApp. Whether
+              you want to ask about our menu, check our opening hours, or just say
+              hello — we're a tap away.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+201284562334" class="contact-tile">
+              <span class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+              </span>
+              <div>
+                <span class="contact-tile-label">Call</span>
+                <span class="contact-tile-value">0128 456 2334</span>
+              </div>
+            </a>
+
+            <a href="https://wa.me/201284562334" class="contact-tile" target="_blank" rel="noopener">
+              <span class="contact-tile-icon contact-tile-icon-wa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 3.6 17.6L2 22l4.5-1.5A11 11 0 1 0 20.5 3.5zm-8.4 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.7.9.9-2.6-.2-.3A9 9 0 1 1 12.1 20.5zm5.1-6.6c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1s-.7.9-.8 1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.8.4a3.2 3.2 0 0 0-1 2.3c0 1.4 1 2.7 1.1 2.9a10.2 10.2 0 0 0 4 3.5c1.6.6 2.2.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.3-.2-.6-.4z"/></svg>
+              </span>
+              <div>
+                <span class="contact-tile-label">WhatsApp</span>
+                <span class="contact-tile-value">Message us</span>
+              </div>
+            </a>
+
+            <a href="#location" class="contact-tile">
+              <span class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2a8 8 0 0 0-8 8c0 5.4 7 11.6 7.3 11.9a1 1 0 0 0 1.4 0c.3-.3 7.3-6.5 7.3-11.9a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+              </span>
+              <div>
+                <span class="contact-tile-label">Visit</span>
+                <span class="contact-tile-value">Find us on the map</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">Y</span>
+        <div>
+          <p class="footer-name">Yolo Cafe</p>
+          <p class="footer-tag">Cafe · Ismailia</p>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <address>
+            J76V+C8C, New Ard El-Gamaiat Street,<br />
+            next to PlayStation HULK, Ismailia,<br />
+            Egypt 41611
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="tel:+201284562334" class="link">0128 456 2334</a></p>
+          <p>
+            <a href="https://wa.me/201284562334" target="_blank" rel="noopener" class="link">
+              WhatsApp us
+            </a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#location">Find Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-base">
+      <div class="container footer-base-inner">
+        <p>&copy; <span id="year">2026</span> Yolo Cafe. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
